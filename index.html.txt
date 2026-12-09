@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Troca Tapa — Cuidado Botânico Natural | 120 ml</title>
+  <meta name="description" content="Repelente botânico artesanal de 120 ml. 100% natural, vegano e livre de DEET. Troque o tapa pelo cuidado botânico." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    // Define fallbacks antes do <body> para que os atributos inline onerror nunca falhem
+    window.renderBrandEmblem = function () {
+      const badge = document.getElementById('brandBadge');
+      if (!badge) return;
+      badge.innerHTML = `
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Selo Troca Tapa">
+          <circle cx="60" cy="60" r="58" fill="#173524"/>
+          <circle cx="60" cy="60" r="53" fill="none" stroke="#c7df76" stroke-width="2.4"/>
+          <circle cx="60" cy="60" r="46" fill="none" stroke="#c7df76" stroke-width="1" stroke-opacity="0.55"/>
+          <path d="M30 88 C20 74, 19 56, 26 42" fill="none" stroke="#8cb359" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M90 88 C100 74, 101 56, 94 42" fill="none" stroke="#8cb359" stroke-width="2.2" stroke-linecap="round"/>
+          <ellipse cx="22" cy="66" rx="6" ry="3" transform="rotate(-35 22 66)" fill="#8cb359"/>
+          <ellipse cx="98" cy="66" rx="6" ry="3" transform="rotate(35 98 66)" fill="#8cb359"/>
+          <path d="M32 104 Q38 86 60 86 Q82 86 88 104 Z" fill="#1b1f1c"/>
+          <rect x="52" y="74" width="16" height="14" rx="5" fill="#d9a87e"/>
+          <path d="M43 56 Q43 82 60 82 Q77 82 77 56 Z" fill="#e2b48c" stroke="#243829" stroke-width="1.8"/>
+          <path d="M44 65 Q47 81 60 81 Q73 81 76 65 Q71 71 60 71 Q49 71 44 65 Z" fill="#4f3d2e"/>
+          <path d="M53 69 Q60 74 67 69" fill="none" stroke="#f6f1e3" stroke-width="2.2" stroke-linecap="round"/>
+          <ellipse cx="60" cy="52" rx="42" ry="13" fill="#cfa96e" stroke="#243829" stroke-width="2"/>
+          <path d="M41 48 Q44 26 60 26 Q76 26 79 48 Z" fill="#dfc08a" stroke="#243829" stroke-width="2"/>
+          <path d="M22 52 Q60 63 98 52" fill="none" stroke="#243829" stroke-width="1.6"/>
+          <path d="M45 57 Q48 84 60 84 Q72 84 75 57" fill="none" stroke="#6b5235" stroke-width="1.8"/>
+          <rect x="57" y="82" width="6" height="5" rx="1.5" fill="#4f3d2e"/>
+          <rect x="44" y="54" width="14" height="10" rx="3" fill="#f4b90a" stroke="#243829" stroke-width="1.8"/>
+          <rect x="62" y="54" width="14" height="10" rx="3" fill="#f4b90a" stroke="#243829" stroke-width="1.8"/>
+          <line x1="58" y1="58" x2="62" y2="58" stroke="#243829" stroke-width="1.8"/>
+        </svg>
+      `;
+    };
+
+    window.renderFallbackBottle = function () {
+      const container = document.getElementById('bottleContainer');
+      if (!container) return;
+      container.innerHTML = `
+        <svg viewBox="0 0 220 370" width="205" height="345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Frasco Troca Tapa 120 ml">
+          <rect x="89" y="14" width="42" height="34" rx="5" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.55)" stroke-width="1.5"/>
+          <rect x="96" y="22" width="28" height="22" rx="3" fill="rgba(235,245,240,0.32)"/>
+          <circle cx="110" cy="31" r="4" fill="#d9e2dc"/>
+          <rect x="83" y="48" width="54" height="24" rx="4" fill="#1b221e"/>
+          <g stroke="#2f3a34" stroke-width="2">
+            <line x1="90" y1="50" x2="90" y2="70"/>
+            <line x1="96" y1="50" x2="96" y2="70"/>
+            <line x1="102" y1="50" x2="102" y2="70"/>
+            <line x1="108" y1="50" x2="108" y2="70"/>
+            <line x1="114" y1="50" x2="114" y2="70"/>
+            <line x1="120" y1="50" x2="120" y2="70"/>
+            <line x1="126" y1="50" x2="126" y2="70"/>
+            <line x1="131" y1="50" x2="131" y2="70"/>
+          </g>
+          <path d="M88 72 L132 72 L156 108 Q164 120 164 136 L164 334 Q164 352 146 352 L74 352 Q56 352 56 334 L56 136 Q56 120 64 108 Z"
+                fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.52)" stroke-width="2"/>
+          <path d="M60 132 L160 132 L160 332 Q160 347 145 347 L75 347 Q60 347 60 332 Z"
+                fill="#8e9438" fill-opacity="0.86"/>
+          <line x1="110" y1="72" x2="114" y2="342" stroke="rgba(255,255,255,0.4)" stroke-width="2.5"/>
+          <rect x="64" y="156" width="92" height="172" rx="10" fill="#f3eee0" stroke="#c8c0ab" stroke-width="1"/>
+          <text x="110" y="176" text-anchor="middle" font-family="Outfit, sans-serif" font-size="9.5" font-weight="800" fill="#1e3929">CHEGA DE SE BATER.</text>
+          <ellipse cx="110" cy="212" rx="34" ry="11" fill="#dec08a" stroke="#243829" stroke-width="1.8"/>
+          <path d="M92 208 Q95 190 110 190 Q125 190 128 208 Z" fill="#e5c894" stroke="#243829" stroke-width="1.8"/>
+          <path d="M96 216 Q96 238 110 238 Q124 238 124 216 Z" fill="#dfb38c" stroke="#243829" stroke-width="1.8"/>
+          <path d="M97 224 Q100 237 110 237 Q120 237 123 224" fill="none" stroke="#4d3b2c" stroke-width="2.5"/>
+          <path d="M104 227 Q110 231 116 227" fill="none" stroke="#243829" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="97" y="213" width="11" height="8" rx="2.5" fill="#f5b800" stroke="#243829" stroke-width="1.6"/>
+          <rect x="112" y="213" width="11" height="8" rx="2.5" fill="#f5b800" stroke="#243829" stroke-width="1.6"/>
+          <line x1="108" y1="216" x2="112" y2="216" stroke="#243829" stroke-width="1.6"/>
+          <text x="110" y="264" text-anchor="middle" font-family="Outfit, sans-serif" font-size="14" font-weight="800" fill="#1b3526">TROCA TAPA</text>
+          <text x="110" y="276" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="6.4" font-weight="700" letter-spacing="1" fill="#3a5645">— CUIDADO BOTÂNICO —</text>
+          <text x="110" y="314" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7.2" font-weight="800" fill="#1b3526">120 ml • 100% NATURAL</text>
+        </svg>
+      `;
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-forest: #0d1d14;
+      --bg-deep: #13281d;
+      --lime: #c7df76;
+      --lime-hover: #d5ea89;
+      --sand: #f6f1e3;
+      --cream: #f4efe2;
+      --text-muted: rgba(246, 241, 227, 0.85);
+      --whatsapp: #25d366;
+      --whatsapp-hover: #2ce06f;
+      --amber: #f4b90a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-forest);
+      color: var(--sand);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Outfit', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Fundo fixo de floresta e cachoeira */
+    .scene-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-color: #102318;
+      background-image:
+        linear-gradient(90deg, rgba(10, 24, 16, 0.78) 0%, rgba(12, 28, 19, 0.36) 54%, rgba(10, 24, 16, 0.44) 100%),
+        linear-gradient(180deg, rgba(9, 21, 14, 0.46) 0%, rgba(9, 21, 14, 0.18) 45%, rgba(10, 23, 16, 0.88) 100%),
+        url('fundo-floresta.jpg'),
+        url('https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1920&q=85');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+    }
+
+    /* Cabeçalho */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(11, 24, 17, 0.72);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(199, 223, 118, 0.16);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #142f20;
+      border: 1.5px solid var(--lime);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), inset 0 0 0 2px rgba(244, 239, 226, 0.14);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
+    }
+
+    .brand:hover .brand-icon {
+      transform: scale(1.06) rotate(-3deg);
+    }
+
+    .brand-icon img,
+    .brand-icon svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand-title {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      color: var(--sand);
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(246, 241, 227, 0.88);
+    }
+
+    .nav-links a:hover {
+      color: var(--lime);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-social-top {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(246, 241, 227, 0.24);
+      background: rgba(18, 38, 28, 0.55);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--sand);
+      transition: all 0.2s ease;
+    }
+
+    .btn-social-top:hover {
+      border-color: var(--lime);
+      color: var(--lime);
+    }
+
+    .btn-wpp-top {
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: var(--lime);
+      color: #112419;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-wpp-top:hover {
+      background: var(--lime-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: calc(100vh - 74px);
+      display: flex;
+      align-items: center;
+      padding: 40px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.06fr 0.94fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: rgba(20, 42, 30, 0.66);
+      border: 1px solid rgba(199, 223, 118, 0.34);
+      color: var(--lime);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-title {
+      font-size: clamp(2.7rem, 5.2vw, 4.55rem);
+      font-weight: 800;
+      line-height: 1.03;
+      text-transform: uppercase;
+      color: var(--sand);
+      margin-bottom: 22px;
+    }
+
+    .hero-title .accent {
+      display: block;
+      color: var(--lime);
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin-bottom: 30px;
+      line-height: 1.65;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 28px;
+      border-radius: 999px;
+      background: var(--lime);
+      color: #102318;
+      font-weight: 800;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--lime-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 15px 26px;
+      border-radius: 999px;
+      background: rgba(16, 35, 25, 0.58);
+      border: 1px solid rgba(246, 241, 227, 0.34);
+      color: var(--sand);
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      backdrop-filter: blur(8px);
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--lime);
+      background: rgba(24, 48, 35, 0.78);
+    }
+
+    /* 3 selos circulares */
+    .hero-seals {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .seal-circle {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: rgba(15, 33, 23, 0.78);
+      border: 1px solid rgba(199, 223, 118, 0.24);
+      backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px;
+      gap: 6px;
+    }
+
+    .seal-circle .emoji {
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    .seal-circle span {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.2;
+      color: var(--sand);
+    }
+
+    /* ============================================================
+       VITRINE LUMINOSA DO FRASCO 120 ML (SUBSTITUI A CAIXA ESCURA VAGA)
+       ============================================================ */
+    .bottle-showcase {
+      position: relative;
+      border-radius: 36px;
+      padding: 40px 28px 30px;
+      /* Vidro bem mais translúcido para a cachoeira e a luz passarem por trás */
+      background:
+        radial-gradient(circle at 50% 44%, rgba(244, 185, 10, 0.22) 0%, rgba(199, 223, 118, 0.18) 34%, rgba(15, 34, 24, 0.28) 74%),
+        linear-gradient(165deg, rgba(255, 255, 255, 0.08) 0%, rgba(13, 29, 20, 0.34) 100%);
+      border: 1px solid rgba(199, 223, 118, 0.34);
+      box-shadow:
+        0 28px 64px rgba(0, 0, 0, 0.42),
+        inset 0 1px 0 rgba(246, 241, 227, 0.26);
+      backdrop-filter: blur(10px) saturate(125%);
+      -webkit-backdrop-filter: blur(10px) saturate(125%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* Halo solar radial atrás do vidro transparente */
+    .bottle-sun-halo {
+      position: absolute;
+      top: 44%;
+      left: 50%;
+      width: 310px;
+      height: 310px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(
+        circle,
+        rgba(246, 241, 227, 0.34) 0%,
+        rgba(244, 185, 10, 0.26) 32%,
+        rgba(199, 223, 118, 0.16) 58%,
+        transparent 76%
+      );
+      filter: blur(14px);
+      pointer-events: none;
+      z-index: 0;
+      animation: breatheGlow 5.5s ease-in-out infinite;
+    }
+
+    /* Anel orbital pontilhado estilo caderno botânico */
+    .bottle-orbit-ring {
+      position: absolute;
+      top: 44%;
+      left: 50%;
+      width: 292px;
+      height: 292px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      border: 1px dashed rgba(246, 241, 227, 0.26);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Marca d'água / sombra ilustrada do mascote de chapéu de palha atrás do frasco */
+    .bottle-mascot-watermark {
+      position: absolute;
+      top: 46%;
+      left: 50%;
+      width: 390px;
+      height: 390px;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.26;
+      filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.35));
+      transition: opacity 0.3s ease;
+    }
+
+    .bottle-showcase:hover .bottle-mascot-watermark {
+      opacity: 0.34;
+    }
+
+    /* Ramos botânicos e bagas nas quinas inspirados no rótulo Troca Tapa */
+    .corner-foliage {
+      position: absolute;
+      width: 132px;
+      height: 132px;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.78;
+    }
+
+    .corner-foliage.top-left {
+      top: -6px;
+      left: -6px;
+    }
+
+    .corner-foliage.bottom-right {
+      bottom: -6px;
+      right: -6px;
+      transform: rotate(180deg);
+    }
+
+    .corner-foliage.top-right {
+      top: -6px;
+      right: -6px;
+      transform: scaleX(-1);
+      opacity: 0.55;
+    }
+
+    /* Selos flutuantes ao redor do frasco */
+    .floating-callout {
+      position: absolute;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(12, 29, 20, 0.78);
+      border: 1px solid rgba(199, 223, 118, 0.44);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.34);
+      backdrop-filter: blur(10px);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--sand);
+      white-space: nowrap;
+    }
+
+    .floating-callout .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 8px var(--lime);
+      flex-shrink: 0;
+    }
+
+    .callout-1 {
+      top: 52px;
+      left: 18px;
+      animation: floatTag 4.8s ease-in-out infinite;
+    }
+
+    .callout-2 {
+      top: 158px;
+      right: 16px;
+      animation: floatTag 5.4s ease-in-out 0.8s infinite;
+    }
+
+    .callout-3 {
+      bottom: 92px;
+      left: 20px;
+      animation: floatTag 5.1s ease-in-out 1.4s infinite;
+    }
+
+    /* Frasco 120 ml + sombra e reflexo no chão */
+    .bottle-stage {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 260px;
+      height: 365px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .bottle-visual {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: floatBottle 5s ease-in-out infinite;
+    }
+
+    .bottle-visual img {
+      max-height: 342px;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 20px 26px rgba(0, 0, 0, 0.45));
+    }
+
+    /* Superfície de apoio com sombra dupla e reflexo dourado do líquido */
+    .bottle-pedestal {
+      width: 190px;
+      height: 22px;
+      margin-top: -8px;
+      border-radius: 50%;
+      background:
+        radial-gradient(ellipse at center, rgba(244, 185, 10, 0.36) 0%, rgba(199, 223, 118, 0.16) 42%, rgba(0, 0, 0, 0.55) 72%, transparent 100%);
+      border-top: 1px solid rgba(246, 241, 227, 0.22);
+      filter: blur(1.5px);
+    }
+
+    .bottle-caption {
+      position: relative;
+      z-index: 2;
+      margin-top: 10px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: rgba(11, 26, 18, 0.62);
+      border: 1px solid rgba(246, 241, 227, 0.18);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sand);
+    }
+
+    @keyframes floatBottle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes breatheGlow {
+      0%, 100% { transform: translate(-50%, -50%) scale(0.96); opacity: 0.85; }
+      50% { transform: translate(-50%, -50%) scale(1.06); opacity: 1; }
+    }
+
+    @keyframes floatTag {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+
+    /* Seções seguintes */
+    section.content-band {
+      padding: 72px 0;
+      position: relative;
+    }
+
+    .glass-panel {
+      background: rgba(14, 31, 22, 0.82);
+      border: 1px solid rgba(199, 223, 118, 0.18);
+      border-radius: 30px;
+      padding: 44px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.36);
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+      font-weight: 800;
+      color: var(--sand);
+      margin-bottom: 14px;
+    }
+
+    .section-lead {
+      color: var(--text-muted);
+      max-width: 660px;
+      margin-bottom: 34px;
+      font-size: 1.03rem;
+    }
+
+    /* Ativos botânicos interativos */
+    .actives-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .active-tab {
+      padding: 11px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(199, 223, 118, 0.28);
+      background: rgba(21, 45, 32, 0.65);
+      color: var(--sand);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .active-tab.is-active,
+    .active-tab:hover {
+      background: var(--lime);
+      color: #102318;
+      border-color: var(--lime);
+    }
+
+    .active-detail {
+      background: rgba(244, 239, 226, 0.06);
+      border: 1px solid rgba(199, 223, 118, 0.22);
+      border-radius: 22px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .active-detail h3 {
+      font-size: 1.4rem;
+      color: var(--lime);
+      margin-bottom: 8px;
+    }
+
+    .active-detail p {
+      color: var(--text-muted);
+      max-width: 640px;
+    }
+
+    .active-tag {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: rgba(199, 223, 118, 0.14);
+      border: 1px solid rgba(199, 223, 118, 0.34);
+      color: var(--lime);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    /* Grid de ocasiões / opções sem preço */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .info-card {
+      background: rgba(21, 44, 32, 0.72);
+      border: 1px solid rgba(199, 223, 118, 0.2);
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .info-card .card-pill {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(199, 223, 118, 0.15);
+      color: var(--lime);
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .info-card h3 {
+      font-size: 1.32rem;
+      color: var(--sand);
+      margin: 10px 0 8px;
+    }
+
+    .info-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--lime);
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-top: 6px;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    details.faq-item {
+      background: rgba(21, 44, 32, 0.68);
+      border: 1px solid rgba(199, 223, 118, 0.2);
+      border-radius: 18px;
+      padding: 20px 24px;
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 1.04rem;
+      color: var(--sand);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: '+';
+      color: var(--lime);
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    details.faq-item[open] summary::after {
+      content: '−';
+    }
+
+    details.faq-item p {
+      margin-top: 12px;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Rodapé */
+    footer {
+      background: rgba(9, 20, 14, 0.94);
+      border-top: 1px solid rgba(199, 223, 118, 0.16);
+      padding: 44px 0 96px;
+      margin-top: 32px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .footer-socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Botão flutuante WhatsApp */
+    .floating-wpp {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 50;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 24px;
+      border-radius: 999px;
+      background: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.96rem;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .floating-wpp:hover {
+      background: var(--whatsapp-hover);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .nav-links {
+        display: none;
+      }
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+      .active-detail {
+        grid-template-columns: 1fr;
+      }
+      .glass-panel {
+        padding: 28px 22px;
+      }
+      .floating-callout {
+        font-size: 0.68rem;
+        padding: 6px 11px;
+      }
+      .callout-1 {
+        top: 24px;
+        left: 12px;
+      }
+      .callout-2 {
+        top: 145px;
+        right: 12px;
+      }
+      .callout-3 {
+        bottom: 84px;
+        left: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="scene-bg" aria-hidden="true"></div>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#topo" class="brand">
+        <span class="brand-icon" id="brandBadge" aria-hidden="true">
+          <img
+            src="mascote-selo.png"
+            alt="Emblema Troca Tapa"
+            onerror="renderBrandEmblem()"
+          />
+        </span>
+        <span>
+          <span class="brand-title">TROCA TAPA</span>
+          <span class="brand-sub">Cuidado Botânico Natural</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#formula">Fórmula</a>
+        <a href="#opcoes">Apresentações</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="btn-social-top">Instagram</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" class="btn-social-top">Facebook</a>
+        <a href="#" data-wpp="Olá! Vim pelo site do Troca Tapa e gostaria de saber mais sobre o repelente botânico de 120 ml." class="btn-wpp-top">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Principal -->
+  <main id="topo">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span>🌿</span>
+            <span>100% Botânico • Artesanal • Vegano</span>
+          </div>
+
+          <h1 class="hero-title">
+            Natureza que protege
+            <span class="accent">sem perrengue.</span>
+          </h1>
+
+          <p class="hero-desc">
+            Troque o tapa pelo cuidado botânico. Uma sinergia pura de óleos essenciais naturais, livre de DEET, criada para proteger, refrescar e perfumar a pele ao ar livre.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#" data-wpp="Olá! Quero falar sobre o Troca Tapa de 120 ml." class="btn-primary">
+              <span>💬</span>
+              <span>Falar no WhatsApp</span>
+            </a>
+            <a href="#formula" class="btn-secondary">
+              <span>Explorar Fórmula</span>
+              <span>→</span>
+            </a>
+          </div>
+
+          <div class="hero-seals">
+            <div class="seal-circle">
+              <span class="emoji">🌱</span>
+              <span>100%<br />Natural</span>
+            </div>
+            <div class="seal-circle">
+              <span class="emoji">🛡️</span>
+              <span>Livre de<br />DEET</span>
+            </div>
+            <div class="seal-circle">
+              <span class="emoji">🐰</span>
+              <span>Fórmula<br />Vegana</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vitrine luminosa e botânica com o frasco de 120 ml -->
+        <aside class="bottle-showcase" aria-label="Apresentação do frasco Troca Tapa 120 ml">
+          <!-- Halo solar e anel botânico atrás do frasco -->
+          <div class="bottle-sun-halo" aria-hidden="true"></div>
+          <div class="bottle-orbit-ring" aria-hidden="true"></div>
+
+          <!-- Marca d'água / sombra artística do mascote, ramos e mosquitinhos ao fundo -->
+          <svg class="bottle-mascot-watermark" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Arco superior estilizado CHEGA DE SE BATER -->
+            <defs>
+              <path id="watermarkArc" d="M 58 176 A 146 146 0 0 1 342 176" />
+            </defs>
+            <text fill="#f6f1e3" font-family="Outfit, sans-serif" font-size="25" font-weight="800" letter-spacing="3.5">
+              <textPath href="#watermarkArc" startOffset="50%" text-anchor="middle">CHEGA DE SE BATER.</textPath>
+            </text>
+
+            <!-- Mosquitinho esquerdo + espiral -->
+            <g transform="translate(88, 128) rotate(-18)" stroke="#f6f1e3" stroke-width="1.6" stroke-linecap="round">
+              <ellipse cx="0" cy="0" rx="4" ry="9" fill="rgba(246,241,227,0.35)"/>
+              <ellipse cx="-8" cy="-4" rx="8" ry="3.2" transform="rotate(-24 -8 -4)" fill="rgba(246,241,227,0.2)"/>
+              <ellipse cx="8" cy="-4" rx="8" ry="3.2" transform="rotate(24 8 -4)" fill="rgba(246,241,227,0.2)"/>
+              <path d="M-3 5 L-9 12 M3 5 L9 12 M0 9 L0 15"/>
+            </g>
+            <path d="M114 114 C122 106, 130 116, 121 122 C116 125, 113 120, 118 117" stroke="#f4b90a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+            <!-- Mosquitinho direito + espiral -->
+            <g transform="translate(312, 128) rotate(18)" stroke="#f6f1e3" stroke-width="1.6" stroke-linecap="round">
+              <ellipse cx="0" cy="0" rx="4" ry="9" fill="rgba(246,241,227,0.35)"/>
+              <ellipse cx="-8" cy="-4" rx="8" ry="3.2" transform="rotate(-24 -8 -4)" fill="rgba(246,241,227,0.2)"/>
+              <ellipse cx="8" cy="-4" rx="8" ry="3.2" transform="rotate(24 8 -4)" fill="rgba(246,241,227,0.2)"/>
+              <path d="M-3 5 L-9 12 M3 5 L9 12 M0 9 L0 15"/>
+            </g>
+            <path d="M286 114 C278 106, 270 116, 279 122 C284 125, 287 120, 282 117" stroke="#f4b90a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+
+            <!-- Silhueta / sombra detalhada do chapéu de palha e ombros -->
+            <path d="M148 164 C152 112, 248 112, 252 164 Z" fill="rgba(244, 239, 226, 0.42)" stroke="#f6f1e3" stroke-width="2"/>
+            <!-- Aba larga do chapéu de palha -->
+            <ellipse cx="200" cy="196" rx="142" ry="44" fill="rgba(218, 190, 136, 0.36)" stroke="#f6f1e3" stroke-width="2.2"/>
+            <path d="M62 196 Q200 232 338 196" stroke="#f6f1e3" stroke-width="1.6" fill="none"/>
+            <!-- Trama sutil da palha -->
+            <path d="M84 188 Q200 214 316 188" stroke="rgba(246,241,227,0.45)" stroke-width="1" stroke-dasharray="5 4" fill="none"/>
+            <path d="M104 205 Q200 228 296 205" stroke="rgba(246,241,227,0.45)" stroke-width="1" stroke-dasharray="6 4" fill="none"/>
+
+            <!-- Contorno rosto, óculos amarelos e ombros por trás do frasco -->
+            <path d="M156 205 Q156 266 200 266 Q244 266 244 205" fill="rgba(223,179,140,0.22)" stroke="#f6f1e3" stroke-width="1.8"/>
+            <rect x="160" y="198" width="32" height="22" rx="6" fill="rgba(244, 185, 10, 0.45)" stroke="#f6f1e3" stroke-width="1.8"/>
+            <rect x="208" y="198" width="32" height="22" rx="6" fill="rgba(244, 185, 10, 0.45)" stroke="#f6f1e3" stroke-width="1.8"/>
+            <path d="M112 316 Q134 274 200 274 Q266 274 288 316 L272 334 Q200 344 128 334 Z" fill="rgba(246,241,227,0.24)" stroke="#f6f1e3" stroke-width="1.8"/>
+
+            <!-- Ramos botânicos inferiores abraçando o personagem -->
+            <path d="M148 336 C106 312, 78 272, 68 224" stroke="#c7df76" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M252 336 C294 312, 322 272, 332 224" stroke="#c7df76" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="116" cy="296" r="4" fill="#f4b90a"/>
+            <circle cx="106" cy="288" r="3.5" fill="#f4b90a"/>
+            <circle cx="284" cy="296" r="4" fill="#f4b90a"/>
+            <circle cx="294" cy="288" r="3.5" fill="#f4b90a"/>
+          </svg>
+
+          <!-- Ramos e bagas inspirados na moldura do rótulo Troca Tapa -->
+          <svg class="corner-foliage top-left" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+            <path d="M12 126 C22 72, 62 32, 124 14" stroke="#c7df76" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M36 86 C26 72, 28 58, 42 52 C46 66, 44 78, 36 86 Z" fill="rgba(199,223,118,0.28)" stroke="#c7df76" stroke-width="1.2"/>
+            <path d="M58 64 C54 48, 62 36, 76 34 C76 48, 70 58, 58 64 Z" fill="rgba(199,223,118,0.28)" stroke="#c7df76" stroke-width="1.2"/>
+            <path d="M84 44 C84 28, 94 20, 108 20 C104 34, 96 42, 84 44 Z" fill="rgba(199,223,118,0.28)" stroke="#c7df76" stroke-width="1.2"/>
+            <path d="M46 78 C62 82, 74 76, 80 64 C66 62, 54 68, 46 78 Z" fill="rgba(199,223,118,0.22)" stroke="#c7df76" stroke-width="1.2"/>
+            <path d="M72 54 C88 60, 100 54, 108 42 C94 40, 82 44, 72 54 Z" fill="rgba(199,223,118,0.22)" stroke="#c7df76" stroke-width="1.2"/>
+            <circle cx="52" cy="70" r="2.8" fill="#f4b90a"/>
+            <circle cx="78" cy="48" r="2.8" fill="#f4b90a"/>
+            <circle cx="102" cy="28" r="2.4" fill="#f4b90a"/>
+          </svg>
+
+          <svg class="corner-foliage top-right" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+            <path d="M12 126 C22 72, 62 32, 124 14" stroke="#c7df76" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M48 74 C40 60, 44 46, 58 42 C60 56, 56 66, 48 74 Z" fill="rgba(199,223,118,0.22)" stroke="#c7df76" stroke-width="1.1"/>
+            <path d="M76 48 C74 34, 82 24, 96 22 C94 36, 86 44, 76 48 Z" fill="rgba(199,223,118,0.22)" stroke="#c7df76" stroke-width="1.1"/>
+          </svg>
+
+          <svg class="corner-foliage bottom-right" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+            <path d="M12 126 C22 72, 62 32, 124 14" stroke="#c7df76" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M36 86 C26 72, 28 58, 42 52 C46 66, 44 78, 36 86 Z" fill="rgba(199,223,118,0.28)" stroke="#c7df76" stroke-width="1.2"/>
+            <path d="M58 64 C54 48, 62 36, 76 34 C76 48, 70 58, 58 64 Z" fill="rgba(199,223,118,0.28)" stroke="#c7df76" stroke-width="1.2"/>
+            <path d="M84 44 C84 28, 94 20, 108 20 C104 34, 96 42, 84 44 Z" fill="rgba(199,223,118,0.28)" stroke="#c7df76" stroke-width="1.2"/>
+            <path d="M46 78 C62 82, 74 76, 80 64 C66 62, 54 68, 46 78 Z" fill="rgba(199,223,118,0.22)" stroke="#c7df76" stroke-width="1.2"/>
+            <circle cx="52" cy="70" r="2.8" fill="#f4b90a"/>
+            <circle cx="78" cy="48" r="2.8" fill="#f4b90a"/>
+          </svg>
+
+          <!-- Micro-selos flutuantes ao redor do frasco -->
+          <div class="floating-callout callout-1">
+            <span class="dot"></span>
+            <span>Óleos Essenciais Puros</span>
+          </div>
+
+          <div class="floating-callout callout-2">
+            <span class="dot"></span>
+            <span>Toque Seco • Não Mancha</span>
+          </div>
+
+          <div class="floating-callout callout-3">
+            <span class="dot"></span>
+            <span>Aroma Herbal Fresco</span>
+          </div>
+
+          <!-- Palco do frasco 120 ml + sombra/reflexo na base -->
+          <div class="bottle-stage">
+            <div class="bottle-visual" id="bottleContainer">
+              <img
+                src="produto-frasco.png"
+                alt="Frasco spray Troca Tapa Cuidado Botânico Natural 120 ml"
+                onerror="renderFallbackBottle()"
+              />
+            </div>
+            <div class="bottle-pedestal" aria-hidden="true"></div>
+          </div>
+
+          <p class="bottle-caption">
+            FRASCO 120 ML • PROTEÇÃO BOTÂNICA DE TOQUE SECO
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Seção Fórmula Botânica -->
+    <section id="formula" class="content-band">
+      <div class="container">
+        <div class="glass-panel">
+          <span class="section-kicker">Sinergia Vegetal</span>
+          <h2 class="section-title">Ativos botânicos que cuidam da pele</h2>
+          <p class="section-lead">
+            Selecionamos óleos essenciais reconhecidos pelo aroma herbáceo fresco e pela proteção suave ao ar livre — sem textura oleosa e sem compostos sintéticos pesados.
+          </p>
+
+          <div class="actives-tabs" role="tablist">
+            <button class="active-tab is-active" data-active="citronela" type="button">Citronela</button>
+            <button class="active-tab" data-active="copaiba" type="button">Óleo de Copaíba</button>
+            <button class="active-tab" data-active="cravo" type="button">Cravo-da-Índia</button>
+            <button class="active-tab" data-active="capim" type="button">Capim-Limão</button>
+          </div>
+
+          <div class="active-detail" id="activeDetail">
+            <div>
+              <h3 id="activeTitle">Citronela</h3>
+              <p id="activeDesc">
+                Clássico ativo botânico de notas cítricas e frescas, cria uma barreira aromática natural ao redor da pele sem deixar sensação pegajosa.
+              </p>
+            </div>
+            <span class="active-tag" id="activeRole">Proteção Aromática</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Apresentações & Ocasiões -->
+    <section id="opcoes" class="content-band">
+      <div class="container">
+        <div class="glass-panel">
+          <span class="section-kicker">Para Cada Rotina</span>
+          <h2 class="section-title">Escolha como levar o Troca Tapa</h2>
+          <p class="section-lead">
+            Atendimento direto e personalizado pelo WhatsApp para tirar dúvidas, consultar disponibilidade e combinar a melhor opção para você.
+          </p>
+
+          <div class="cards-grid">
+            <article class="info-card">
+              <div>
+                <span class="card-pill">Uso Diário</span>
+                <h3>Frasco Spray 120 ml</h3>
+                <p>Tamanho ideal para carregar na mochila, bolsa de praia, carro ou deixar na varanda no fim de tarde.</p>
+              </div>
+              <a href="#" data-wpp="Olá! Gostaria de consultar disponibilidade do frasco Troca Tapa 120 ml." class="card-link">Consultar no WhatsApp →</a>
+            </article>
+
+            <article class="info-card">
+              <div>
+                <span class="card-pill">Trilha &amp; Camping</span>
+                <h3>Kit Ar Livre</h3>
+                <p>Combinação pensada para viagens em família, acampamentos, pescaria e finais de semana em meio à natureza.</p>
+              </div>
+              <a href="#" data-wpp="Olá! Quero saber mais sobre as opções de kits do Troca Tapa para viagem e camping." class="card-link">Conversar sobre kits →</a>
+            </article>
+
+            <article class="info-card">
+              <div>
+                <span class="card-pill">Parcerias &amp; Eventos</span>
+                <h3>Lojas, Pousadas &amp; Brindes</h3>
+                <p>Leve o cuidado botânico do Troca Tapa para pousadas, áreas de camping, espaços wellness e eventos ao ar livre.</p>
+              </div>
+              <a href="#" data-wpp="Olá! Tenho interesse em parcerias ou encomendas especiais do Troca Tapa." class="card-link">Falar sobre parcerias →</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Dúvidas Frequentes -->
+    <section id="duvidas" class="content-band">
+      <div class="container">
+        <div class="glass-panel">
+          <span class="section-kicker">Perguntas Frequentes</span>
+          <h2 class="section-title">Dúvidas sobre o uso</h2>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Como aplicar o Troca Tapa corretamente?</summary>
+              <p>Agite suavemente o frasco de 120 ml antes de usar e borrife sobre a pele exposta a cerca de 15 cm de distância, espalhando com as mãos. Reaplique sempre que sentir necessidade ao ar livre.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>A fórmula deixa a pele oleosa ou grudenta?</summary>
+              <p>Não. O Troca Tapa foi desenvolvido para oferecer toque seco, absorção rápida e frescor botânico imediato.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Contém DEET ou ingredientes de origem animal?</summary>
+              <p>Zero DEET e 100% vegano. Toda a fórmula é baseada em extratos e óleos essenciais vegetais.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong class="brand-title">TROCA TAPA — CUIDADO BOTÂNICO NATURAL</strong>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 6px;">
+          Chega de se bater. Fórmula artesanal, vegana e livre de DEET • Frasco 120 ml.
+        </p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="#" data-wpp="Olá! Vim pelo site do Troca Tapa." class="btn-primary">💬 WhatsApp</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="btn-secondary">Instagram</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" class="btn-secondary">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="#" data-wpp="Olá! Gostaria de falar com a equipe do Troca Tapa." class="floating-wpp" aria-label="Falar no WhatsApp">
+    <span>💬</span>
+    <span>Falar no WhatsApp</span>
+  </a>
+
+  <script>
+    // Substitua pelo número oficial do WhatsApp (DDI + DDD + Número, apenas dígitos)
+    const WHATSAPP_PHONE = '5511999999999';
+
+    document.querySelectorAll('[data-wpp]').forEach((el) => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        const msg = encodeURIComponent(el.getAttribute('data-wpp'));
+        window.open(`https://wa.me/${WHATSAPP_PHONE}?text=${msg}`, '_blank', 'noopener');
+      });
+    });
+
+    // Ativos botânicos interativos
+    const activesData = {
+      citronela: {
+        title: 'Citronela',
+        desc: 'Clássico ativo botânico de notas cítricas e frescas, cria uma barreira aromática natural ao redor da pele sem deixar sensação pegajosa.',
+        role: 'Proteção Aromática'
+      },
+      copaiba: {
+        title: 'Óleo de Copaíba',
+        desc: 'Resina amazônica tradicionalmente valorizada pelo cuidado calmante e emoliente, deixando a pele macia e equilibrada.',
+        role: 'Cuidado & Emoliência'
+      },
+      cravo: {
+        title: 'Cravo-da-Índia',
+        desc: 'Traz notas quentes e especiadas que potencializam a sinergia botânica e prolongam a presença aromática ao ar livre.',
+        role: 'Sinergia Natural'
+      },
+      capim: {
+        title: 'Capim-Limão',
+        desc: 'Proporciona sensação imediata de frescor herbal e leveza, perfeito para dias quentes, praia e caminhadas.',
+        role: 'Frescor Imediato'
+      }
+    };
+
+    document.querySelectorAll('.active-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.active-tab').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const item = activesData[btn.dataset.active];
+        if (item) {
+          document.getElementById('activeTitle').textContent = item.title;
+          document.getElementById('activeDesc').textContent = item.desc;
+          document.getElementById('activeRole').textContent = item.role;
+        }
+      });
+    });
+  </script>
+</body>
+</html>
