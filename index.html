@@ -32,11 +32,9 @@
           <ellipse cx="60" cy="52" rx="42" ry="13" fill="#cfa96e" stroke="#243829" stroke-width="2"/>
           <path d="M41 48 Q44 26 60 26 Q76 26 79 48 Z" fill="#dfc08a" stroke="#243829" stroke-width="2"/>
           <path d="M22 52 Q60 63 98 52" fill="none" stroke="#243829" stroke-width="1.6"/>
-          <path d="M45 57 Q48 84 60 84 Q72 84 75 57" fill="none" stroke="#6b5235" stroke-width="1.8"/>
-          <rect x="57" y="82" width="6" height="5" rx="1.5" fill="#4f3d2e"/>
-          <rect x="44" y="54" width="14" height="10" rx="3" fill="#f4b90a" stroke="#243829" stroke-width="1.8"/>
-          <rect x="62" y="54" width="14" height="10" rx="3" fill="#f4b90a" stroke="#243829" stroke-width="1.8"/>
-          <line x1="58" y1="58" x2="62" y2="58" stroke="#243829" stroke-width="1.8"/>
+          <rect x="44" y="51" width="14" height="10" rx="3" fill="#f5b800" stroke="#243829" stroke-width="1.8"/>
+          <rect x="62" y="51" width="14" height="10" rx="3" fill="#f5b800" stroke="#243829" stroke-width="1.8"/>
+          <line x1="58" y1="55" x2="62" y2="55" stroke="#243829" stroke-width="1.8"/>
         </svg>
       `;
     };
@@ -46,6 +44,13 @@
       if (!container) return;
       container.innerHTML = `
         <svg viewBox="0 0 220 370" width="205" height="345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Frasco Troca Tapa 120 ml">
+          <defs>
+            <linearGradient id="botanicalLiquidGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#a2c965" stop-opacity="0.92"/>
+              <stop offset="50%" stop-color="#c3e28a" stop-opacity="0.86"/>
+              <stop offset="100%" stop-color="#96be58" stop-opacity="0.92"/>
+            </linearGradient>
+          </defs>
           <rect x="89" y="14" width="42" height="34" rx="5" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.55)" stroke-width="1.5"/>
           <rect x="96" y="22" width="28" height="22" rx="3" fill="rgba(235,245,240,0.32)"/>
           <circle cx="110" cy="31" r="4" fill="#d9e2dc"/>
@@ -62,8 +67,10 @@
           </g>
           <path d="M88 72 L132 72 L156 108 Q164 120 164 136 L164 334 Q164 352 146 352 L74 352 Q56 352 56 334 L56 136 Q56 120 64 108 Z"
                 fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.52)" stroke-width="2"/>
+          <!-- Líquido verde claro botânico com borda fina no tom verde-oliva da foto -->
           <path d="M60 132 L160 132 L160 332 Q160 347 145 347 L75 347 Q60 347 60 332 Z"
-                fill="#8e9438" fill-opacity="0.86"/>
+                fill="#b8d97c" fill-opacity="0.78" stroke="#8a8e2a" stroke-width="1.6"/>
+          <ellipse cx="110" cy="132" rx="50" ry="3.5" fill="rgba(218, 238, 172, 0.55)" stroke="#8a8e2a" stroke-width="1.2"/>
           <line x1="110" y1="72" x2="114" y2="342" stroke="rgba(255,255,255,0.4)" stroke-width="2.5"/>
           <rect x="64" y="156" width="92" height="172" rx="10" fill="#f3eee0" stroke="#c8c0ab" stroke-width="1"/>
           <text x="110" y="176" text-anchor="middle" font-family="Outfit, sans-serif" font-size="9.5" font-weight="800" fill="#1e3929">CHEGA DE SE BATER.</text>
@@ -80,6 +87,21 @@
           <text x="110" y="314" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="7.2" font-weight="800" fill="#1b3526">120 ml • 100% NATURAL</text>
         </svg>
       `;
+    };
+
+    // Tenta carregar as variações de nome da imagem no repositório antes de exibir o vetor
+    window.handleBottleImageError = function (img) {
+      const fallbacks = [
+        './produto-frasco.png?v=6',
+        './produto-frasco.jpg?v=6'
+      ];
+      const step = parseInt(img.dataset.step || '0', 10);
+      if (step < fallbacks.length) {
+        img.dataset.step = String(step + 1);
+        img.src = fallbacks[step];
+      } else {
+        window.renderFallbackBottle();
+      }
     };
   </script>
 
@@ -597,14 +619,14 @@
       filter: drop-shadow(0 20px 26px rgba(0, 0, 0, 0.45));
     }
 
-    /* Superfície de apoio com sombra dupla e reflexo dourado do líquido */
+    /* Superfície de apoio com sombra dupla e reflexo verde-claro/oliva do líquido */
     .bottle-pedestal {
       width: 190px;
       height: 22px;
       margin-top: -8px;
       border-radius: 50%;
       background:
-        radial-gradient(ellipse at center, rgba(244, 185, 10, 0.36) 0%, rgba(199, 223, 118, 0.16) 42%, rgba(0, 0, 0, 0.55) 72%, transparent 100%);
+        radial-gradient(ellipse at center, rgba(184, 217, 124, 0.36) 0%, rgba(138, 142, 42, 0.24) 42%, rgba(0, 0, 0, 0.55) 72%, transparent 100%);
       border-top: 1px solid rgba(246, 241, 227, 0.22);
       filter: blur(1.5px);
     }
@@ -898,6 +920,9 @@
       .nav-links {
         display: none;
       }
+      .btn-social-top {
+        display: none;
+      }
       .cards-grid {
         grid-template-columns: 1fr;
       }
@@ -1114,11 +1139,37 @@
           <div class="bottle-stage">
             <div class="bottle-visual" id="bottleContainer">
               <img
-                src="produto-frasco.png"
+                src="./produto-frasco.jpg.png?v=6"
                 alt="Frasco spray Troca Tapa Cuidado Botânico Natural 120 ml"
-                onerror="renderFallbackBottle()"
+                onerror="handleBottleImageError(this)"
               />
             </div>
+            <div class="bottle-pedestal" aria-hidden="true"></div>
+          </div>
+
+          <p class="bottle-caption">
+            FRASCO 120 ML • PROTEÇÃO BOTÂNICA DE TOQUE SECO
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Seção Fórmula Botânica -->
+    <section id="formula" class="content-band">
+      <div class="container">
+        <div class="glass-panel">
+          <span class="section-kicker">Sinergia Vegetal</span>
+          <h2 class="section-title">Ativos botânicos que cuidam da pele</h2>
+          <p class="section-lead">
+            Selecionamos óleos essenciais reconhecidos pelo aroma herbáceo fresco e pela proteção suave ao ar livre — sem textura oleosa e sem compostos sintéticos pesados.
+          </p>
+
+          <div class="actives-tabs" role="tablist">
+            <button class="active-tab is-active" data-active="citronela" type="button" role="tab" aria-selected="true">Citronela</button>
+            <button class="active-tab" data-active="copaiba" type="button" role="tab" aria-selected="false">Óleo de Copaíba</button>
+            <button class="active-tab" data-active="cravo" type="button" role="tab" aria-selected="false">Cravo-da-Índia</button>
+            <button class="active-tab" data-active="capim" type="button" role="tab" aria-selected="false">Capim-Limão</button>
+          </div>
             <div class="bottle-pedestal" aria-hidden="true"></div>
           </div>
 
@@ -1254,8 +1305,8 @@
   </a>
 
   <script>
-    // Substitua pelo número oficial do WhatsApp (DDI + DDD + Número, apenas dígitos)
-    const WHATSAPP_PHONE = '5511999999999';
+    // Número oficial do WhatsApp (DDI + DDD + Número, apenas dígitos)
+    const WHATSAPP_PHONE = '5511947394244';
 
     document.querySelectorAll('[data-wpp]').forEach((el) => {
       el.addEventListener('click', (e) => {
@@ -1291,8 +1342,12 @@
 
     document.querySelectorAll('.active-tab').forEach((btn) => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.active-tab').forEach((b) => b.classList.remove('is-active'));
+        document.querySelectorAll('.active-tab').forEach((b) => {
+          b.classList.remove('is-active');
+          b.setAttribute('aria-selected', 'false');
+        });
         btn.classList.add('is-active');
+        btn.setAttribute('aria-selected', 'true');
         const item = activesData[btn.dataset.active];
         if (item) {
           document.getElementById('activeTitle').textContent = item.title;
